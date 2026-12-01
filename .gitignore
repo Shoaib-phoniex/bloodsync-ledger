@@ -1,0 +1,23 @@
+# Compiled Java files
+build/
+*.class
+
+# Eclipse settings
+.settings/
+
+# IDE files
+.idea/
+
+# Logs
+*.log
+
+# Sensitive credentials
+.env
+*.properties
+*.pem
+*.key
+
+# OS files
+.DS_Store
+Thumbs.dbWebContent/WEB-INF/lib.zip
+WebContent/WEB-INF/lib.zip
