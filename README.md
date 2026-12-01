@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# BloodSync Ledger
 
 \### A Secure Blockchain-Enabled Emergency Blood Donation and Coordination Platform
@@ -212,3 +213,7 @@ The database export is included in the repository:
 
 \*\*Repository:\*\* \[BloodSync Ledger – GitHub](https://github.com/Shoaib-phoniex/bloodsync-ledger)
 
+=======
+# bloodsync-ledger
+A secure blockchain-enabled blood donation and emergency coordination platform using Java, JSP, Servlets, MySQL, Ethereum, and IPFS.
+>>>>>>> 47fc6622d87466c4c5e543799d332b272163642d
